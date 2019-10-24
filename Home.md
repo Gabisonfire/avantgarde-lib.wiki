@@ -2,7 +2,8 @@
 
 ### Quickstart
 
-`using System;
+```cs
+using System;
 using Avantgarde.Core;
 
 namespace Tests
@@ -20,4 +21,5 @@ namespace Tests
             
         }
     }
-}`
+}
+```
