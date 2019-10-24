@@ -23,3 +23,17 @@ namespace Tests
     }
 }
 ```
+
+ag_settings.json file in the application folder.
+
+```json
+{
+  "IsArchive": false,
+  "Relaunch": true,
+  "ExeName": "myapp.exe",
+  "CloseMethod": "wait",
+  "TempDir": "temp/",
+  "FileManifest": "http://myupdaterepo.com/files_to_update.json",
+  "CurrentVersion": "1.3.2.0"
+}
+```
