@@ -7,12 +7,12 @@ Example:
     "TargetVersion": "0.0.2.0",
     "files": [
         {
-            "source": "http://localhost:8080/dummy",
-            "destination": "dummy"
+            "source": "http://myrepo.com/somedll.dll",
+            "destination": "somedll.dll"
         },
         {
-            "source": "http://localhost:8080/test.zip",
-            "destination": "C:\\test\\allo\\test.zip",
+            "source": "http://myrepo.com/test.zip",
+            "destination": "C:\\some\\local\\folder\\test.zip",
             "tags" : ["static"]
         }
     ]
@@ -29,6 +29,6 @@ Example:
   * tags: string array
     * Values available:
       * static: Defines the destination path as static; or full path. Otherwise, the path is relative to the application directory.
-      * master: Required when using IsArchive, defines the archive to be extracted before files are copied.
+      * master: Required when using `IsArchive` setting; defines the archive to be extracted before files are copied.
       * skipExisting: Will skip the file if it already exists
-      * dontCreateTargetDir: Will not create destination directory
+      * dontCreateTargetDir: Will not create destination directory; will fail if it doesn't exist.
