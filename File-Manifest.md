@@ -18,6 +18,29 @@ Example:
     ]
 }
 ```
+Example with archive. **Need to set IsArchive to "true" in your settings file.**:
+Assuming update.zip contains: somedll.dll, someconfig.json
+```json
+{
+    "TargetVersion": "0.0.2.0",
+    "files": [
+        {
+            "source": "http://myrepo.com/update.zip",
+            "destination": "update.zip",
+            "tags": ["master"]
+        },
+        {
+            "source": "somedll.dll",
+            "destination": "somedll.dll",
+        },
+        {
+            "source": "someconfig.json",
+            "destination": "new_config.json",
+            "tags" : ["skipExisting"]
+        }
+    ]
+}
+```
 
 * TargetVersion: string
   * The version you want your application to be updated to using the `<major version>.<minor version>.<build number>.<revision>` format
