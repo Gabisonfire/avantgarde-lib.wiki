@@ -18,3 +18,9 @@ Example:
     ]
 }
 ```
+
+* TargetVersion: string
+  * The version you want your application to be updated to. <major version>.<minor version>.<build number>.<revision> format
+* files: array of files to update
+  * source: string
+    * The source of the file, can be a path or a url
