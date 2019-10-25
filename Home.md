@@ -1,7 +1,7 @@
 # Avantgarde
 
-[File Manifest](https://github.com/Gabisonfire/avantgarde-lib/wiki/File-Manifest)
-[Settings](https://github.com/Gabisonfire/avantgarde-lib/wiki/Settings)
+* [File Manifest](https://github.com/Gabisonfire/avantgarde-lib/wiki/File-Manifest)
+* [Settings](https://github.com/Gabisonfire/avantgarde-lib/wiki/Settings)
 
 ### Quickstart
 
