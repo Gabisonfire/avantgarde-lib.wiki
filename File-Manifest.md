@@ -18,8 +18,9 @@ Example:
     ]
 }
 ```
-Example with archive. **Need to set IsArchive to "true" in your settings file.**:
-Assuming update.zip contains: somedll.dll, someconfig.json
+Example using an archive **Need to set IsArchive to "true" in your settings file.**:
+
+update.zip contains: somedll.dll, someconfig.json
 ```json
 {
     "TargetVersion": "0.0.2.0",
