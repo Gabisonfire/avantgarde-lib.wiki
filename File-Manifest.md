@@ -24,3 +24,11 @@ Example:
 * files: array of files to update
   * source: string
     * The source of the file, can be a path or a url
+  * destination: string
+   * Where the file should be place on disk. View tags
+  * tags: string array
+   * Values available:
+    * static: Defines the destination path as static ie full path. Otherwise relative to the application directory.
+    * master: Required when using IsArchive, defines the archive to be extracted before files are copied.
+    * skipExisting: Will skip the file if it already exists
+    * dontCreateTargetDir: Will not create destination directory
