@@ -25,10 +25,10 @@ Example:
   * source: string
     * The source of the file, can be a path or a url
   * destination: string
-    * Where the file should be place on disk. View tags
+    * Where the file should be placed on disk. View tags below.
   * tags: string array
     * Values available:
-      * static: Defines the destination path as static ie full path. Otherwise relative to the application directory.
+      * static: Defines the destination path as static; or full path. Otherwise, the path is relative to the application directory.
       * master: Required when using IsArchive, defines the archive to be extracted before files are copied.
       * skipExisting: Will skip the file if it already exists
       * dontCreateTargetDir: Will not create destination directory
