@@ -1,12 +1,15 @@
 # Avantgarde
 
+[File Manifest](https://github.com/Gabisonfire/avantgarde-lib/wiki/File-Manifest)
+[Settings](https://github.com/Gabisonfire/avantgarde-lib/wiki/Settings)
+
 ### Quickstart
 
 ```cs
 using System;
 using Avantgarde.Core;
 
-namespace Tests
+namespace Test
 {
     class Program
     {
@@ -16,15 +19,13 @@ namespace Tests
             if(update.CheckForUpdates())
             {
                 update.Update();                
-            }
-
-            
+            }   
         }
     }
 }
 ```
 
-ag_settings.json file in the application folder.
+Create and put "ag_settings.json" file in the root of your application folder.
 
 ```json
 {
