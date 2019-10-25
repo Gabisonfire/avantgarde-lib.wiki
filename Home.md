@@ -3,6 +3,7 @@
 * [File Manifest](https://github.com/Gabisonfire/avantgarde-lib/wiki/File-Manifest)
 * [Settings](https://github.com/Gabisonfire/avantgarde-lib/wiki/Settings)
 * [Class Reference](https://github.com/Gabisonfire/avantgarde-lib/wiki/Class-Reference)
+* [Update flow](https://github.com/Gabisonfire/avantgarde-lib/wiki/Update-flow)
 
 ### Quickstart
 
